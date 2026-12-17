@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Talal Bushlaibi 👋
 
-<!--
-**tbushlaibi/tbushlaibi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year **Computer Engineering** student at the **University of Bahrain**. I like working where hardware meets software, from microcontrollers and FPGAs up to web applications, and I'm interested in how devices and networks connect.
 
-Here are some ideas to get you started:
+🔍 **Open to internships and entry-level opportunities** in embedded systems, IoT, software development and networking.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+- **Embedded systems & IoT**: microcontroller programming, interrupts, UART and sensor and actuator integration
+- **Digital design**: VHDL, FPGA design and processor datapaths
+- **Software & web development**: object-oriented Java, PHP and MySQL
+- **Networking**: routing and switching
+
+## Tech stack
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white)
+![VHDL](https://img.shields.io/badge/VHDL-4B5563?style=flat)
+![RISC-V](https://img.shields.io/badge/RISC--V-283272?style=flat&logo=riscv&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## Featured projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [Smart Lock System](https://github.com/tbushlaibi/Smart-Lock-System) | Keypad door lock with PIN authentication, lockout after failed attempts, and interrupt-driven emergency and override controls | Arduino, C++ |
+| [RISC-V Processor](https://github.com/tbushlaibi/RISC-V-Processor) | Single-cycle 64-bit RISC-V processor covering arithmetic, loads and stores, and branches | VHDL |
+| [Digital Dice Simulator](https://github.com/tbushlaibi/Digital-Dice-Simulator) | FPGA dice with button debouncing, an LFSR random generator and LED pip display | VHDL, FPGA |
+| [Course Registration System](https://github.com/tbushlaibi/Course-Registration-System) | Student registration system that enforces GPA-based credit limits and course rules | Java |
+
+## Get in touch
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-tbushlaibi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tbushlaibi)
+[![Email](https://img.shields.io/badge/Email-bushlaibi.t%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:bushlaibi.t@gmail.com)
